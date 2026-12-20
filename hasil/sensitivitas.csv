@@ -1,0 +1,19 @@
+uji,skenario,metode,R
+bobot Weighting,3:2:5,Weighting,0.0
+bobot Weighting,1:1:1,Weighting,0.0
+bobot Weighting,5:3:2,Weighting,0.0
+prioritas Lexicographic,G3 > G1 > G2,Lexicographic,0.0
+prioritas Lexicographic,G1 > G3 > G2,Lexicographic,0.0742
+prioritas Lexicographic,G1 > G2 > G3,Lexicographic,0.0742
+batas terumbu,"D_i x0,8",Weighting,0.0
+batas terumbu,"D_i x0,8",Lexicographic,0.0
+batas terumbu,"D_i x1,2",Weighting,0.0
+batas terumbu,"D_i x1,2",Lexicographic,0.0
+proporsi wisata bahari,"theta = 0,60",Weighting,0.0
+proporsi wisata bahari,"theta = 0,60",Lexicographic,0.0
+proporsi wisata bahari,"theta = 0,90",Weighting,0.0
+proporsi wisata bahari,"theta = 0,90",Lexicographic,0.0
+rasio biaya,"rho = 0,75",Weighting,0.0
+rasio biaya,"rho = 0,75",Lexicographic,0.0
+rasio biaya,"rho = 0,85",Weighting,0.0
+rasio biaya,"rho = 0,85",Lexicographic,0.0

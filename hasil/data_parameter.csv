@@ -1,0 +1,27 @@
+simbol,keterangan,nilai,sumber,label
+h_S,Harga snorkeling (ribu Rp/peserta),173.3,[10]-[12],nyata
+h_D,Harga fun dive (ribu Rp/peserta),640.0,[13],nyata
+rho,Rasio biaya terhadap harga,0.814,[5],asumsi
+p_D,Iuran lingkungan per penyelam (ribu Rp),50.0,[2],nyata
+m_S,Laba per peserta snorkeling (ribu Rp),32.2,Pers. (1),dihitung
+m_D,Laba per peserta selam (ribu Rp),68.8,Pers. (1),dihitung
+q,Kursi per kapal per trip,40.0,[10],nyata
+r,Trip per hari,4.0,"[10],[11]",nyata
+n,Jumlah kapal wisata laut,13.0,kalibrasi,asumsi
+C0,Kapasitas dasar (kursi/hari),2080.0,n*q*r,dihitung
+theta,Proporsi wisatawan berwisata bahari,0.75,[4],asumsi
+T_W,Target wisatawan (orang/hari),1524.0,[1],dihitung
+T_L,Target laba (ribu Rp/hari),67000.0,-,asumsi
+U_D,Permintaan selam (orang/hari),490.0,[5],nyata
+U_DT,Batas permintaan selam T,357.0,s_i*U_D,dihitung
+DDK_selam_T,DDK selam T,1129.0,"[5],[6]",nyata
+DDK_snorkel_T,DDK snorkeling T,11.0,"[3],[4]",nyata
+D_T,Batas kunjungan terumbu T,1140.0,Tabel 3,dihitung
+U_DM,Batas permintaan selam M,37.0,s_i*U_D,dihitung
+DDK_selam_M,DDK selam M,431.0,"[5],[6]",nyata
+DDK_snorkel_M,DDK snorkeling M,47.0,"[3],[4]",asumsi
+D_M,Batas kunjungan terumbu M,478.0,Tabel 3,dihitung
+U_DA,Batas permintaan selam A,96.0,s_i*U_D,dihitung
+DDK_selam_A,DDK selam A,742.0,"[5],[6]",nyata
+DDK_snorkel_A,DDK snorkeling A,27.0,"[3],[4]",asumsi
+D_A,Batas kunjungan terumbu A,769.0,Tabel 3,dihitung
